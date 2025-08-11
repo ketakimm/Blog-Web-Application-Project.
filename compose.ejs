@@ -1,0 +1,10 @@
+<%- include("partials/header") %>
+<div class="container">
+  <h2>Compose a new Post</h2>
+  <form action="/compose" method="POST">
+    <input type="text" name="postTitle" placeholder="Title" required>
+    <textarea name="postBody" placeholder="Put up your thoughts here..." rows="8" required></textarea>
+    <button type="submit">Publish</button>
+  </form>
+</div>
+<%- include("partials/footer") %>

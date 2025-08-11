@@ -1,0 +1,45 @@
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin: 0;
+  padding: 0;
+  background: #FFDCDC;
+}
+
+header {
+  background: #386641;
+  color: #0E2148;
+  padding: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+.container {
+  padding: 15px;
+  max-width: 800px;
+  margin: auto;
+  background: bisque;
+}
+
+.post {
+  margin-bottom: 20px;
+}
+
+form input, form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: #BBFBFF;
+  color: #E1E9C9;
+  border: none;
+  cursor: pointer;
+}
